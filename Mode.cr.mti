@@ -1,0 +1,13 @@
+C:/Users/hp/Documents/Digital_SD/SynchronousUpDownCounter.v {1 {vlog -work work -stats=none C:/Users/hp/Documents/Digital_SD/SynchronousUpDownCounter.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module SynchronousUpDownCounter
+
+Top level modules:
+	SynchronousUpDownCounter
+
+} {} {}} C:/Users/hp/Documents/Digital_SD/Mode10_counter.v {0 {vlog -work work -stats=none C:/Users/hp/Documents/Digital_SD/Mode10_counter.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+** Error: C:/Users/hp/Documents/Digital_SD/Mode10_counter.v(1): Cannot open `include file "master_slave_JKFF.v".
+-- Compiling module Mode10_counter
+
+} {3.0 4.0} {}}

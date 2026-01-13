@@ -1,0 +1,33 @@
+module AddSub(a,b,mode,s,cout);
+input[3:0] a,b;
+input mode;
+output[3:0] s;
+output cout;
+wire[3:0] d;
+xor(d[0],b[0],mode);
+xor(d[1],b[1],mode);
+xor(d[2],b[2],mode);
+xor(d[3],b[3],mode);
+RippleAdder R1(a,d,mode,s,cout);
+endmodule
+
+module simulate;
+reg[3:0] a,b;
+reg mode;
+wire[3:0] s;
+wire cout;
+
+AddSub As1(a,b,mode,s,cout);
+
+initial
+begin
+    a=4'b0101; b=4'b1110; mode=1'b0;
+    #50;
+    a=4'b0110; b=4'b0010; mode=1'b0;
+    #50;
+    a=4'b0101; b=4'b1110; mode=1'b1;
+    #50;
+    a=4'b0110; b=4'b0010; mode=1'b1;
+end
+endmodule
+
